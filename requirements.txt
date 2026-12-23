@@ -2,8 +2,11 @@
 fastapi
 uvicorn[standard]
 python-multipart
+
 sentence-transformers
 faiss-cpu
 langchain-text-splitters
+
 groq
 python-dotenv
+pdfplumber
