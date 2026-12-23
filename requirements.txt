@@ -3,10 +3,12 @@ fastapi
 uvicorn[standard]
 python-multipart
 
-sentence-transformers
+numpy
 faiss-cpu
+scikit-learn
+
 langchain-text-splitters
+pdfplumber
 
 groq
 python-dotenv
-pdfplumber

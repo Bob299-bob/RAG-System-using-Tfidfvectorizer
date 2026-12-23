@@ -6,5 +6,9 @@ splitter = RecursiveCharacterTextSplitter(
     chunk_overlap=50
 )
 
+
 def chunks(file):
-    return splitter.split_text(file)
+
+    pdf_chunk = splitter.split_text(file)
+
+    return pdf_chunk
